@@ -70,7 +70,7 @@ sudo apt-get install git
 
 ### 以下用 bbsadm 的身分
 
-您可以透過下列方式下載到 OpenPtt 的原始程式碼: https://github.com/clamtestbbs/openptt
+您可以透過下列方式下載到 OpenPtt 的程式碼: https://github.com/clamtestbbs/openptt
 ```
     git clone https://github.com/clamtestbbs/openptt
 ```
