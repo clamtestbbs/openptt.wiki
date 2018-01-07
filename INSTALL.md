@@ -208,5 +208,5 @@ new 一個帳號叫 SYSOP , 然後 logout 再 login , 這樣子就會擁有站�
 1. 這個程式是在 initial shared memory 用的, 只有開機後第一次執行, 或是
    你手動清除 shm 後才需要執行
 
-2. bin/mbbsd 23 是指定要 bind 23 port, 依照 UNIX 規定, 1024 以下的 port
+2. `bin/mbbsd 23` 是指定要 bind 23 port, 依照 UNIX 規定, 1024 以下的 port
    須要有 root 權限, 所以如果要 bind 23 port 的話就要用 root 去執行,3000 port 則不需要
