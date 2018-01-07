@@ -138,9 +138,9 @@ gedit --encoding=big5 pttbbs.conf
 
 如果編譯發生各種問題，可以記下來，藉由搜尋引擎或論壇爬文討論找到可能的解法
 
-或到 `ptt2.cc` 的 PttSrc 板詢問
+或到 telnet://ptt2.cc 的 PttSrc 板詢問
 
-其實在 ptt2.cc 的 PttSrc 就有不少文可以爬看看了
+其實在 telnet://ptt2.cc 的 PttSrc 就有不少文可以爬看看了
 
 那邊還有一些在基本編譯設定上相關的問題, 有不少可以參考的建議、解答
 
@@ -203,3 +203,10 @@ new 一個帳號叫 SYSOP , 然後 logout 再 login , 這樣子就會擁有站�
 開板,開群組,以及搬動群組的方法請看 PttSrc 板的精華區
 
 ***其他部分或此條目未詳盡之處，將再另開條目補充，這裡只敘述快速架設的方法。***
+
+註:
+1. 這個程式是在 initial shared memory 用的, 只有開機後第一次執行, 或是
+   你手動清除 shm 後才需要執行
+
+2. bin/mbbsd 23 是指定要 bind 23 port, 依照 UNIX 規定, 1024 以下的 port
+   須要有 root 權限, 所以如果要 bind 23 port 的話就要用 root 去執行,3000 port 則不需要
