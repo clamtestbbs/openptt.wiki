@@ -62,7 +62,9 @@ sudo apt-get install git
 
 ## ３. 取得 PttBBS 原始碼
 
-接下來步驟請切換到作業系統中的 bbsadm 帳號進行，對於相關編輯器設定熟悉的人請直接 `su - bbsadm` 即可
+接下來步驟請切換到作業系統中的 bbsadm 帳號進行，
+
+對於相關編輯器設定熟悉的人請直接 `su - bbsadm` 即可
 
 若剛接觸 Linux 等相關作業系統者，也可在圖形介面登出後登入名為「PttBBS」的帳號
 
@@ -92,7 +94,9 @@ sudo apt-get install git
 
 依據您的須求, 修改 pttbbs.conf
 
-這時候就可以依自己喜好及相關需要選擇各種編輯器 (像是 `gedit` , `vim` 或其它介面等)，如用以下指令：
+這時候就可以依自己喜好及相關需要選擇各種編輯器 
+
+(像是 `gedit` , `vim` 或其它介面等)，如用以下指令：
 
 ```
 gedit --encoding=big5 pttbbs.conf 
@@ -116,7 +120,9 @@ gedit --encoding=big5 pttbbs.conf
 
 ## ５. 編譯 PttBBS
 
-11. 執行 `make OSTYPE=linux BBSHOME=/home/bbs all install` (注意 `OSTYPE` 的大小寫，FreeBSD使用者請把 "`linux`" 改成 "`FreeBSD`")
+11. 執行 `make OSTYPE=linux BBSHOME=/home/bbs all install` 
+
+(注意 `OSTYPE` 的大小寫，FreeBSD使用者請把 "`linux`" 改成 "`FreeBSD`")
 
 ![](https://i.imgur.com/59q39E1.png)
 
@@ -152,9 +158,9 @@ gedit --encoding=big5 pttbbs.conf
 
 並執行 `cd /home/bbs; bin/initbbs`
 
-**如果您的 BBS中已經有資料了, 請務必不要執行本部份步驟.**
+**如果您的 BBS 中已經有資料了, 請務必不要執行本部份步驟.**
 
-以下步驟是給第一次安裝 BBS 的時候使用的
+以上步驟是給第一次安裝 BBS 的時候使用的
 
 ## ７. 啟動 BBS
 
