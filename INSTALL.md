@@ -8,7 +8,7 @@
 
 ## ０. 安裝作業系統
 
-目前 Linux (如：Debian、Ubuntu) 、FreeBSD 等平台於近期(2018年)測試過可以運行
+目前 Linux (如：Debian、Ubuntu) 、FreeBSD 等平台於近期(2018年)測試過可以運行大部分功能
 
 在這裡的記錄用的 Linux 發行版本, 則會採用目前仍算主流的 **Ubuntu 作業系統**
 
